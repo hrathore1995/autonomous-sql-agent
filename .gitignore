@@ -1,0 +1,17 @@
+# Python environments
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Database Data (Do not push massive Kaggle CSVs to GitHub!)
+database/*.csv
+database/pgdata/
+database/postgres_data/
+
+# LLMOps & Fine-Tuning Artifacts
+adapters/
+data/*.jsonl
+
+# OS generated files
+.DS_Store

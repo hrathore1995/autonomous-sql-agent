@@ -1,0 +1,5 @@
+# Apple Silicon Machine Learning Framework
+mlx-lm==0.16.0  # Or latest compatible version
+
+# PostgreSQL Database Adapter
+psycopg2-binary==2.9.9
